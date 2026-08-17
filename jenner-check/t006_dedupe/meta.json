@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_dedupe",
+  "source_file": "Codes/Code-DeDupe.txt",
+  "source_blob_sha": "86ab6ba04738a1fd86b2358d65c94c56313fd31a",
+  "source_commit": "c0052f71567eab9bfcad5d5925ad2f36dd2d3ee3",
+  "notes": "SAS Data Studio DATA-step transform keeping only the most-recent record per FullName/Address via BY ... UpdatedDate / last.Address; autoexec builds a small pre-sorted contact-update feed where one person has a stale and a fresh record at the same address, so the bundle proves the stale duplicate is dropped (4 input rows -> 3 output rows)."
+}

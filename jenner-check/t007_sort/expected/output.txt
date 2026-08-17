@@ -1,0 +1,9 @@
+
+  Obs  LastName  PostalCode
+-----  --------  ----------
+    1  Alvarez   10001
+    2  Wu        10001
+    3  Petrov    53703
+    4  Diaz      94110
+    5  Nguyen    94110
+

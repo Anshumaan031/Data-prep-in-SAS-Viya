@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_cluster",
+  "source_file": "Codes/Code-Cluster.txt",
+  "source_blob_sha": "5e96a3d6ce1ede928cb02d120cb511529f21c267",
+  "source_commit": "c0052f71567eab9bfcad5d5925ad2f36dd2d3ee3",
+  "notes": "SAS Data Studio DATA-step transform that numbers duplicate-record clusters via BY FullName Address / first.Address (name-literal \"ClusterNum\"n kept verbatim from the original); autoexec builds a small pre-sorted contacts table with two genuine duplicate (FullName,Address) pairs so ClusterNum only advances on a real group change, matching the BY-group semantics the script relies on."
+}

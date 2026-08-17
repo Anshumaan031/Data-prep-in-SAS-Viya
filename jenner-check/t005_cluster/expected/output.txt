@@ -1,0 +1,9 @@
+
+  Obs  ClusterNum      FullName      Address
+-----  ----------  ------------  -----------
+    1           1  Alice Nguyen  100 Elm St
+    2           1  Alice Nguyen  100 Elm St
+    3           2  Ben Alvarez   200 Oak Ave
+    4           2  Ben Alvarez   200 Oak Ave
+    5           3  Carla Diaz    300 Pine Rd
+

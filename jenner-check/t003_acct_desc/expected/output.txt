@@ -1,0 +1,9 @@
+
+  Obs     ACCT_DESC  ACCT_ID  ACCT_TYPE
+-----  ------------  -------  ---------
+    1  Savings           101  SAV
+    2  Money Market      102  MM
+    3  Checking          103  CHK
+    4  Savings           104  SAV
+    5  Unknown           105
+

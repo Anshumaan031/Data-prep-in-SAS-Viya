@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_sort",
+  "source_file": "Codes/Code-Sort.txt",
+  "source_blob_sha": "cb1af7748f648965d19dfa58c00611212678db11",
+  "source_commit": "c0052f71567eab9bfcad5d5925ad2f36dd2d3ee3",
+  "notes": "SAS Data Studio's Sort building block -- a DATA step SET with a BY statement and no explicit output filtering, relying on SAS Viya CAS's documented on-the-fly by-group partitioning (no PROC SORT needed client-side). Jenner's CAS DATA step currently expects pre-sorted input for SET+BY (an unsorted feed raises 'BY variables are not properly sorted' rather than partitioning on the fly), so autoexec ships the mock PostalCode/LastName rows pre-ordered to exercise the same BY-group logic; see run log for the implicit-sort gap noted separately."
+}

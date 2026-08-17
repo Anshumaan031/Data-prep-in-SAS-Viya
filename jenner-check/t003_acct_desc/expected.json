@@ -1,0 +1,11 @@
+{
+  "_captured_at": "2026-08-17T21:24:00Z",
+  "_captured_run_id": "r_407bdd3f263f415c8dd1656eacaefc54",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote mycas.acct_desc (5 rows, 3 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

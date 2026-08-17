@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T21:15:00Z",
+  "_captured_run_id": "r_32321d985aad4827b372c694b523647c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote profile_results_column_metrics (2 rows, 61 columns).",
+    "NOTE: Wrote profile_results_tableinfo (1 rows, 61 columns).",
+    "NOTE: Wrote profile_results_frequencies_high (2 rows, 61 columns).",
+    "NOTE: PROC PRINT completed: 2 observations printed, 36 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

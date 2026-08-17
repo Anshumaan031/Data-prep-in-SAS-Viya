@@ -1,0 +1,10 @@
+
+  Obs  Customer_Status  CUSTOMER_ID  FirstName  LastName
+-----  ---------------  -----------  ---------  --------
+    1  Existing                7001  Alice      Nguyen
+    2  Existing                7502  Marco      Silva
+    3  Existing                8000  Priya      Rao
+    4  New                     8001  Kevin      Brooks
+    5  New                     8420  Fiona      Chan
+    6  New                     9110  Hannah     Diaz
+

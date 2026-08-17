@@ -1,0 +1,36 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA profile_results_table
+
+NOTE: Processing inline DATALINES (53 lines)
+
+NOTE: Read 53 rows from DATALINES.
+NOTE: Wrote profile_results_table (53 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA profile_results_column_metrics profile_results_tableinfo profile_results_frequencies_high profile_results_frequencies_low profile_results_patterns_high profile_results_patterns_low profile_results_idanalysis profile_results_outliers_high profile_results_outliers_low
+
+NOTE: Multi-output DATA step splits stream into: profile_results_column_metrics profile_results_tableinfo profile_results_frequencies_high profile_results_frequencies_low profile_results_patterns_high profile_results_patterns_low profile_results_idanalysis profile_results_outliers_high profile_results_outliers_low
+
+NOTE: Read 53 rows from profile_results_table.
+NOTE: Wrote profile_results_column_metrics (2 rows, 61 columns).
+NOTE: Wrote profile_results_tableinfo (1 rows, 61 columns).
+NOTE: Wrote profile_results_frequencies_high (2 rows, 61 columns).
+NOTE: Wrote profile_results_frequencies_low (0 rows, 61 columns).
+NOTE: Wrote profile_results_patterns_high (1 rows, 61 columns).
+NOTE: Wrote profile_results_patterns_low (0 rows, 61 columns).
+NOTE: Wrote profile_results_idanalysis (0 rows, 61 columns).
+NOTE: Wrote profile_results_outliers_high (0 rows, 61 columns).
+NOTE: Wrote profile_results_outliers_low (0 rows, 61 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=profile_results_tableinfo
+
+NOTE: PROC PRINT completed: 1 observations printed, 5 variables
+NOTE: PROC PRINT data=profile_results_column_metrics
+
+NOTE: PROC PRINT completed: 2 observations printed, 36 variables
+NOTE: PROC PRINT data=profile_results_frequencies_high
+
+NOTE: PROC PRINT completed: 2 observations printed, 5 variables
