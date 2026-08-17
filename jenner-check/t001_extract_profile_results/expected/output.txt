@@ -1,0 +1,15 @@
+
+  Obs  table_source_caslib_name  table_source_table_name  table_creation_date  table_modification_date  table_nrows
+-----  ------------------------  -----------------------  -------------------  -----------------------  -----------
+    1  public                    customers                   20MAY11:08:40:00         20MAY11:08:40:00           25
+
+  Obs    column_name  datatype  unique_threshold_reached  max_num  max_char  max_length_char  mean_num  median_num  min_num  min_char  min_length_char  mode_num  mode_char  mode_count  blanks_count  blanks_pct  nulls_count  nulls_pct  patterns_unique_count  patterns_unique_pct  pk_candidate  stddev_num  stderr_num  unique_count  unique_pct  actual_boolean_count  actual_date_count  actual_integer_count  actual_real_count  actual_string_count  actual_column_type  actual_column_type_pct  column_phys_width  column_phys_position  format_name  format_num_decimals
+-----  -------------  --------  ------------------------  -------  --------  ---------------  --------  ----------  -------  --------  ---------------  --------  ---------  ----------  ------------  ----------  -----------  ---------  ---------------------  -------------------  ------------  ----------  ----------  ------------  ----------  --------------------  -----------------  --------------------  -----------------  -------------------  ------------------  ----------------------  -----------------  --------------------  -----------  -------------------
+    1  CUSTOMER_ID    INT64     N                            8025                          .    8012.4        8012     8001                          .         .                      .             0           .            0          0                      .                    .  Y                    7.3           .            25         100                     0                  0                    25                  0                    0  INTEGER                                100                  8                     1                                 .
+    2  CUSTOMER_NAME  CHAR      N                               .                          .         .           .        .                          .         .                      .             1           .            0          4                      .                    .  N                      .           .            22          88                     0                  0                     0                  0                   25  STRING                                 100                 40                     2                                 .
+
+  Obs    column_name  column_type  freq_value_num  freq_value_char  freq_count
+-----  -------------  -----------  --------------  ---------------  ----------
+    1  CUSTOMER_ID    num                    8001                            5
+    2  CUSTOMER_NAME  char                      .  Smith                     6
+

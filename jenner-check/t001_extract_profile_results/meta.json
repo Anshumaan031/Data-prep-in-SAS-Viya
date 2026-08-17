@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_extract_profile_results",
+  "source_file": "Codes/02_SAS_client_extract_profile_results_into_separate_tables.sas",
+  "source_blob_sha": "da32551e95245b26d02af54856302b29fcf3fcb1",
+  "source_commit": "c0052f71567eab9bfcad5d5925ad2f36dd2d3ee3",
+  "notes": "SAS Institute's standard DATA-step utility (unmodified logic) that fans a CAS dataDiscover.profile results table into 9 reporting tables via RowId-coded select/when dispatch and BY-group (ColumnId,RowId) processing; autoexec.sas supplies a small hand-built profile_results_table (one numeric column, one character column) covering table-info, frequency, and pattern RowId branches since the repo ships no sample profile output alongside this script."
+}

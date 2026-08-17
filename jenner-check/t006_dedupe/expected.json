@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-17T21:36:00Z",
+  "_captured_run_id": "r_5bebaba565f8469b9e344e520580d5c2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote mycas.contacts_updates (4 rows, 4 columns).",
+    "NOTE: Wrote mycas.contacts_deduped (3 rows, 4 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

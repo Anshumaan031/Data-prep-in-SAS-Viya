@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_customer_status",
+  "source_file": "Codes/customer_status_datastep.txt",
+  "source_blob_sha": "26e11e108721b8b211e9682197bce1ea79b6749e",
+  "source_commit": "c0052f71567eab9bfcad5d5925ad2f36dd2d3ee3",
+  "notes": "SAS Data Studio custom DATA-step transform template (Customer_Status = New/Existing based on CUSTOMER_ID > 8000); repo used {{_dp_...}} placeholders and CAS caslib= options -- substituted with a live cas session/libname and a small mock customers table covering both branches. length used $8 in place of the original's varchar(8) (see run log: varchar(n) in a LENGTH statement is documented CAS syntax that Jenner's parser currently rejects)."
+}

@@ -1,0 +1,11 @@
+{
+  "_captured_at": "2026-08-17T21:40:00Z",
+  "_captured_run_id": "r_286b7bea72e8409192966604ef566b5e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote mycas.contacts_sorted_out (5 rows, 2 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

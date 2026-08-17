@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_bmi_heart",
+  "source_file": "Codes/converted_BMI_using_heart.txt",
+  "source_blob_sha": "c92021144af78ec3a950ac109c8e491c1757ee21",
+  "source_commit": "c0052f71567eab9bfcad5d5925ad2f36dd2d3ee3",
+  "notes": "SAS Data Studio DATA-step transform (kept the Data Step half of the file; the CASL half is the identical logic wrapped for dataStep.runCode) computing BMI = weight/height^2*703 and bucketing into BMI_Group 1/2; substituted sashelp.heart (the exact dataset this file is named after) for the repo's unspecified {{_dp_inputTable}} placeholder -- self-contained, no CAS session needed -- so both group branches are exercised on real height/weight data."
+}

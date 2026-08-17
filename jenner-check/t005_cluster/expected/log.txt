@@ -1,0 +1,26 @@
+NOTE: Option OBS changed to 100.
+NOTE: The session MYSESSION connected successfully to Cloud Analytic Services localhost using port 5570. The UUID is d1ecb743-cf6f-4dfa-bd8f-215396734f05. The user is jenner and the default CASLIB is CASUSER(jenner).
+NOTE: The session is using 1 workers.
+NOTE: Libref MYCAS was successfully assigned as follows:
+      Engine:        CAS
+      Physical Name: CASUSER(jenner)
+NOTE: DATA mycas.contacts_sorted
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote mycas.contacts_sorted (5 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA mycas.contacts_clustered
+
+
+NOTE: Read 5 rows from mycas.contacts_sorted.
+NOTE: Wrote mycas.contacts_clustered (5 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=mycas.contacts_clustered
+
+NOTE: PROC PRINT completed: 5 observations printed, 3 variables

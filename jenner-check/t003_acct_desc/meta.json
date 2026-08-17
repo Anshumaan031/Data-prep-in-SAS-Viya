@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_acct_desc",
+  "source_file": "Codes/data_step_ACCT_DESC.txt",
+  "source_blob_sha": "6f0777ec4ded8cb7964fb5561eb2a0726285698d",
+  "source_commit": "c0052f71567eab9bfcad5d5925ad2f36dd2d3ee3",
+  "notes": "SAS Data Studio DATA-step transform mapping ACCT_TYPE codes (SAV/MM/CHK/blank) to ACCT_DESC labels; autoexec builds a small mock accounts table covering all four branches (Savings/Money Market/Checking/Unknown), substituting a live caslib for the repo's {{_dp_...}} placeholders. length used $20 in place of the original's varchar(20) -- see t002's notes on the varchar(n) parser gap."
+}
